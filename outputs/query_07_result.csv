@@ -1,0 +1,4 @@
+Segment,Unique_Customers,Total_Orders,Total_Revenue,Total_Profit,Profit_Margin,Revenue_Per_Customer
+Consumer,983,4946,"₹266,134,335.50","₹106,797,930.49",40.13%,"₹270,736.86"
+Corporate,600,2999,"₹165,151,818.53","₹68,262,185.18",41.33%,"₹275,253.03"
+Home Office,399,1939,"₹102,824,363.65","₹40,996,641.35",39.87%,"₹257,705.17"

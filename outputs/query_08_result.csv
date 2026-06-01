@@ -1,0 +1,11 @@
+Customer_ID,Customer_Name,Segment,Region,Total_Orders,Total_Units,Total_Revenue,Total_Profit
+CUST-1753,Manthan Dugar,Consumer,North,11,37,"₹1,137,462.84","₹530,673.86"
+CUST-0276,Rayaan Trivedi,Corporate,East,10,36,"₹933,746.98","₹393,756.30"
+CUST-1519,Devika Naidu,Consumer,North,9,23,"₹888,909.84","₹337,328.79"
+CUST-0205,Harini Mammen,Corporate,North,13,59,"₹880,384.00","₹377,970.82"
+CUST-1395,Zarna Mangal,Consumer,South,8,29,"₹857,567.89","₹241,422.65"
+CUST-0021,Ekbal Garg,Corporate,North,8,38,"₹857,220.99","₹312,094.77"
+CUST-0639,Nandini Chandran,Consumer,West,10,23,"₹829,382.86","₹293,548.06"
+CUST-1249,Lakshmi Ram,Home Office,West,7,14,"₹807,379.50","₹331,057.29"
+CUST-1966,William Chana,Corporate,North,6,31,"₹804,193.31","₹610,839.16"
+CUST-1346,Nakul Pathak,Consumer,North,10,24,"₹798,968.11","₹311,858.37"

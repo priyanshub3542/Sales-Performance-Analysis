@@ -1,0 +1,17 @@
+Category,Sub_Category,Order_Count,Units_Sold,Total_Revenue,Total_Profit,Profit_Margin,Revenue_Rank
+Technology,Laptops,801,1200,"₹120,930,942.79","₹48,422,565.12",40.04%,1
+Technology,Monitors,855,2220,"₹80,711,853.34","₹32,503,552.09",40.27%,2
+Technology,Phones,857,1555,"₹79,896,786.27","₹32,439,860.65",40.60%,3
+Technology,Tablets,803,1456,"₹70,520,750.78","₹28,666,148.03",40.65%,4
+Furniture,Tables,667,2718,"₹43,655,884.14","₹17,263,998.42",39.55%,5
+Furniture,Desks,667,2604,"₹38,235,284.47","₹15,499,045.99",40.54%,6
+Technology,Accessories,824,3597,"₹37,876,398.79","₹15,577,401.51",41.13%,7
+Furniture,Bookcases,583,3338,"₹23,281,476.31","₹9,385,285.21",40.31%,8
+Furniture,Chairs,459,1927,"₹19,167,788.10","₹7,862,154.52",41.02%,9
+Furniture,Furnishings,636,4752,"₹10,604,753.96","₹4,674,768.09",44.08%,10
+Office Supplies,Storage,350,2599,"₹2,635,625.92","₹1,073,215.45",40.72%,11
+Office Supplies,Envelopes,535,4022,"₹2,471,919.32","₹1,025,143.11",41.47%,12
+Office Supplies,Binders,491,3744,"₹1,071,449.12","₹432,874.32",40.40%,13
+Office Supplies,Labels,336,2313,"₹1,058,590.58","₹430,879.51",40.70%,14
+Office Supplies,Paper,504,3922,"₹1,010,468.16","₹410,979.66",40.67%,15
+Office Supplies,Art,516,3923,"₹980,545.63","₹388,885.34",39.66%,16
